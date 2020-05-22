@@ -16,3 +16,5 @@ To construct this circuit, you must cut the lamp cord (get an extension cord). T
  GPIO pin should not really matter.
 
 New information about more specific components to come soon.
+
+Willard Sullivan, 5/21/2020
