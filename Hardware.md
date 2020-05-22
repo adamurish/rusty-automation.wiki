@@ -14,3 +14,5 @@ To construct this circuit, you must cut the lamp cord (get an extension cord). T
 	Make sure to wire the relay into the positive wire. This is often the white wire.
 
  GPIO pin should not really matter.
+
+New information about more specific components to come soon.
